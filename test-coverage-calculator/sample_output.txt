@@ -1,0 +1,45 @@
+
+Test Coverage Report
+====================
+
+Statement Coverage:
+85.71%
+
+Branch Coverage:
+60.0%
+
+Total Statements:
+14
+
+Executed Statements:
+12
+
+Missed Statements:
+2
+
+Total Branches:
+5
+
+Executed Branches:
+3
+
+Missed Branches:
+2
+
+Executed Statement IDs:
+['S1', 'S10', 'S11', 'S12', 'S13', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S9']
+
+Missed Statement IDs:
+['S14', 'S8']
+
+Executed Branch IDs:
+['B1_divide_by_zero_false', 'B2_number_negative', 'B2_number_positive']
+
+Missed Branch IDs:
+['B1_divide_by_zero_true', 'B2_number_zero']
+
+Summary:
+The simulated test suite covers basic calculator operations, valid division,
+positive number classification, and negative number classification. It does not
+cover divide-by-zero handling or zero number classification, so those appear as
+coverage gaps.
